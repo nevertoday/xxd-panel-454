@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 454｜Dotted Pictogram: keeps the photograph and distils its subject, actions and objects into detail-free Isotype pictogram silhouettes and indicator marks. The hue comes from the most restrained colour in the photo, pushed to a muted mid value, in hard-edged flat fills with no shading and no perspective, against a pale cool grey-white ground in value alone. Fine-line framing marks and an evenly spaced dotted leader string the signs along a stepped diagonal from upper left to lower right, so the story is read from the route. The marks stay scattered and apart, with a larger top margin, empty space outweighing the imagery, nothing on the edges, no decoration in the blanks, and no lettering, cool and humorous. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-454 or asks for an Isotype pictogram, dotted leader or silhouette route from a photo.",
+  "short_description": "虚点象形：把照片里的人和物收成单色剪影，沿虚点折线连成路线",
+  "zh-CN": {
+    "name": "虚点象形",
+    "tagline": "把照片里的主体、动作和物件收成单色象形，沿虚点折线串成路线。",
+    "look": "上半留着原照片，人物、动作、物件和真实光影都在，保持摄影原貌，这里不加字。下半是浅冷灰白底上的单色象形图解：主体、动作和物件收成没有细节的剪影和指示记号，一种专色硬边平涂，剪影没有明暗，也没有透视，颜色取自照片里最沉稳的一种，压成含灰的中明度，只和浅底比明暗，看着安静、克制、理性，带一点冷幽默。细线框标和等距的虚点引导线把记号从左上折到右下依次连上，首尾在对角上均衡，事情顺着这条路线读出来。记号散开、彼此隔开，空白明显比图形多，上边留得更大，页边匀齐，图形不碰边，空白处不加装饰，设计里不写任何字。",
+    "traits": [
+      "单色象形剪影",
+      "等距虚点引导线",
+      "细线框标",
+      "浅冷灰白底",
+      "左上折向右下"
+    ],
+    "good": [
+      "主体、动作和物件都清楚的照片：走路的人、一只狗、一杯咖啡、几颗柠檬",
+      "能连成一条小路线的日常场景：给植物浇水、走过沙丘、在墙边走路",
+      "轮廓单纯、适合收成剪影的静物、植物和室内一角"
+    ],
+    "poor": [
+      "要保留质感、明暗和透视，或画成写实插画的需求",
+      "想要多种颜色、渐变，或在空白处加装饰的需求",
+      "想在设计里写标题、说明或任何文字的需求",
+      "挤在一起、分不出主体和先后，连不成一条路线的画面"
+    ]
+  },
+  "en": {
+    "name": "Dotted Pictogram",
+    "tagline": "Turns a photo's subject, actions and objects into single-colour pictograms strung on a dotted line.",
+    "look": "The upper half keeps the photograph: people, actions, objects and real light stay in their photographic look, and no words are added there. The lower half is a single-colour Isotype pictogram diagram on a pale cool grey-white ground. The subject, the actions and the objects become detail-free silhouettes and indicator marks, filled flat in one spot colour with hard edges, no shading and no perspective; the hue is the most restrained colour in the photo, pushed to a muted mid value, and it meets the pale ground in value alone, so the page looks quiet, restrained and rational, with a dry humour. Fine-line framing marks and an evenly spaced dotted leader string the signs along a stepped diagonal from upper left to lower right, the start and the end balancing across the diagonal, and the story is read from the route; the marks sit scattered and apart, empty space clearly outweighs them, the top margin is larger, the margins are even, nothing touches the edges, nothing decorative is added to the blanks, and the design carries no lettering.",
+    "traits": [
+      "Single-colour pictogram silhouettes",
+      "Evenly spaced dotted leader",
+      "Fine-line framing marks",
+      "Pale cool grey-white ground",
+      "Diagonal from upper left to lower right"
+    ],
+    "good": [
+      "A photo with a clear subject, action and objects: a person walking, a dog, a cup of coffee, a few lemons",
+      "An everyday scene that can become a short route: watering a plant, crossing a dune, walking by a wall",
+      "A still life, a plant or a corner of a room with a simple outline that can become a silhouette"
+    ],
+    "poor": [
+      "Requests to keep texture, shading and perspective, or to draw a realistic illustration",
+      "Requests for several colours, a gradient, or decoration in the empty areas",
+      "Requests for a title, a caption or any lettering in the design",
+      "A crowded picture with no clear subject or sequence, which cannot be read as a route"
+    ]
+  },
+  "ja": {
+    "name": "点線の象形",
+    "tagline": "写真の主体と動作と物を一色の象形にまとめ、点線の折れ線でつなぎます。",
+    "look": "上半分は元の写真のままです。人物、動作、物と本物の光が残り、写真としての姿を保ち、ここには字を足しません。下半分は薄い冷たい灰白の地に置いた、一色のアイソタイプ式の象形図解です。主体と動作と物は細部のない剪影と指示記号になり、一つの特色を硬い縁で平らに塗り、剪影に陰影も透視もなく、色は写真でいちばん落ち着いた色から取って灰を含んだ中明度に抑え、薄い地とは明度だけで対比するので、静かで控えめで理性的に見え、少し乾いたユーモアがあります。細い線の枠印と等間隔の点線の引出線が、記号を左上から右下へ折れながら順につなぎ、始まりと終わりは対角で釣り合い、話はその経路から読めます。記号は散らばって互いに離れ、空白が図より明らかに多く、上の余白はより大きく、周囲の余白は揃い、図は縁に触れず、空白に装飾は足さず、設計に文字は一切ありません。",
+    "traits": [
+      "一色の象形剪影",
+      "等間隔の点線引出線",
+      "細い線の枠印",
+      "薄い冷たい灰白の地",
+      "左上から右下への折れ線"
+    ],
+    "good": [
+      "主体と動作と物がはっきりした写真：歩く人、犬、一杯のコーヒー、幾つかのレモン",
+      "短い経路にできる日常の場面：植物に水をやる、砂丘を歩く、壁のそばを通る",
+      "剪影にしやすい、輪郭の単純な静物、植物、部屋の一角"
+    ],
+    "poor": [
+      "質感や陰影や透視を残したい、写実的な挿画にしたい場合",
+      "何色も使いたい、グラデーションにしたい、空白に装飾を足したい場合",
+      "設計に題や説明や文字を入れたい場合",
+      "主体も前後も分からず、一つの経路として読めない混み合った画面"
+    ]
+  },
+  "ko": {
+    "name": "점선 상형",
+    "tagline": "사진 속 주체와 동작과 사물을 단색 상형으로 모아 점선 꺾은선으로 잇습니다.",
+    "look": "위쪽은 원래 사진입니다. 사람과 동작, 사물과 실제 빛은 남고, 사진의 모습을 지키며, 여기에는 글자를 더하지 않습니다. 아래쪽은 옅고 차가운 회백색 바탕 위의 단색 아이소타입 상형 도해입니다. 주체와 동작과 사물은 세부 없는 실루엣과 지시 기호가 되고, 하나의 별색을 딱딱한 가장자리로 평평하게 칠하며, 실루엣에는 명암도 원근도 없습니다. 색은 사진에서 가장 차분한 색에서 가져와 회색이 섞인 중간 명도로 낮추고, 옅은 바탕과는 명도만으로 대비되어 조용하고 절제되고 이성적으로 보이며, 건조한 유머가 조금 있습니다. 가는 선 테두리 표시와 등간격 점선 지시선이 기호를 왼쪽 위에서 오른쪽 아래로 꺾이며 차례로 잇고, 시작과 끝은 대각으로 균형을 이루며, 이야기는 그 경로에서 읽힙니다. 기호는 흩어져 서로 떨어져 있고, 빈자리가 그림보다 뚜렷이 많으며, 위 여백이 더 크고, 둘레 여백은 고르고, 그림은 가장자리에 닿지 않으며, 빈자리에는 장식을 넣지 않고, 디자인에는 글자가 전혀 없습니다.",
+    "traits": [
+      "단색 상형 실루엣",
+      "등간격 점선 지시선",
+      "가는 선 테두리 표시",
+      "옅고 차가운 회백 바탕",
+      "왼쪽 위에서 오른쪽 아래로 꺾이는 선"
+    ],
+    "good": [
+      "주체와 동작과 사물이 분명한 사진: 걷는 사람, 개, 커피 한 잔, 레몬 몇 개",
+      "짧은 경로가 되는 일상 장면: 식물에 물 주기, 모래언덕 걷기, 벽 옆을 지나기",
+      "실루엣으로 줄이기 좋은, 윤곽이 단순한 정물, 식물, 방의 한구석"
+    ],
+    "poor": [
+      "질감과 명암과 원근을 남기거나 사실적인 삽화로 그리고 싶은 경우",
+      "여러 색, 그라데이션, 또는 빈자리에 장식을 넣고 싶은 경우",
+      "디자인에 제목, 설명, 어떤 글자든 넣고 싶은 경우",
+      "주체와 순서가 안 보여 하나의 경로로 읽을 수 없는 붐비는 화면"
+    ]
+  },
+  "ar": {
+    "name": "مسار الرموز",
+    "tagline": "يحوّل موضوع الصورة وحركتها وأشياءها إلى رموز تصويرية بلون واحد موصولة بخط منقط.",
+    "look": "يبقى النصف العلوي الصورة الأصلية: الأشخاص والحركة والأشياء والضوء الحقيقي، بمظهرها الفوتوغرافي، ومن دون كلمات تُضاف هنا. يصير النصف السفلي رسماً توضيحياً بالرموز التصويرية على طريقة أيزوتايب، بلون واحد على أرضية رمادية بيضاء باردة فاتحة. تُختزل العناصر والحركة والأشياء إلى ظلال تصويرية وعلامات إرشادية بلا تفاصيل، تُفرش بلون موضعي واحد وحواف صلبة، بلا تظليل ولا منظور؛ ويُؤخذ اللون من أهدأ لون في الصورة ويُخفَّض إلى قيمة متوسطة مشوبة بالرماد، فيتقابل مع الأرضية الفاتحة في القيمة وحدها، فيبدو هادئاً ومقتصداً وعقلياً، مع فكاهة جافة. تربط علامات الإطار بالخط الرفيع وخط إرشاد منقط متساوي المسافات الرموز واحداً بعد الآخر على خط منكسر من أعلى اليسار إلى أسفل اليمين، فيتوازن الطرفان على القطر، وتُقرأ الحكاية من المسار. تتفرق العلامات وتبتعد عن بعضها، ويغلب الفراغ على الرسم بوضوح، ويكون الهامش العلوي أوسع، وتتساوى الهوامش، ولا يلمس الرسم الحواف، ولا يُضاف زخرف إلى الفراغ، ولا تُكتب أي كلمة في التصميم.",
+    "traits": [
+      "ظلال تصويرية بلون واحد",
+      "خط إرشاد منقط متساوي",
+      "علامات إطار بخط رفيع",
+      "أرضية رمادية بيضاء باردة",
+      "خط منكسر من أعلى اليسار"
+    ],
+    "good": [
+      "صورة واضحة الموضوع والحركة والأشياء: شخص يمشي، كلب، فنجان قهوة، بضع ليمونات",
+      "مشهد يومي يمكن أن يصير مساراً قصيراً: سقي نبتة، عبور كثيب، المشي بمحاذاة جدار",
+      "طبيعة صامتة أو نبتة أو ركن غرفة بمحيط بسيط يصلح ظلاً تصويرياً"
+    ],
+    "poor": [
+      "طلب الإبقاء على الملمس والتظليل والمنظور، أو الرسم الواقعي",
+      "طلب ألوان عدة أو تدرجاً أو زخرفة في الفراغ",
+      "طلب عنوان أو شرح أو أي كتابة في التصميم",
+      "صورة مزدحمة بلا موضوع واضح ولا تسلسل، فلا تُقرأ مساراً"
+    ]
+  }
+}

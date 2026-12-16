@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 454"
+  short_description: "虚点象形：把照片里的人和物收成单色剪影，沿虚点折线连成路线"
+  default_prompt: "Use $xxd-panel-454 to turn my photo into Dotted Pictogram artwork."
